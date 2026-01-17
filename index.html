@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вантажні перевезення | Послуги вантажників</title>
+    <meta name="description" content="Професійні послуги вантажників та вантажні перевезення. Квартирні переїзди, офісні переїзди, вивіз сміття.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="#" class="logo">
+                    <svg class="logo__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 8H17V4H3C1.9 4 1 4.9 1 6V17H3C3 18.66 4.34 20 6 20C7.66 20 9 18.66 9 17H15C15 18.66 16.34 20 18 20C19.66 20 21 18.66 21 17H23V12L20 8ZM6 18.5C5.17 18.5 4.5 17.83 4.5 17C4.5 16.17 5.17 15.5 6 15.5C6.83 15.5 7.5 16.17 7.5 17C7.5 17.83 6.83 18.5 6 18.5ZM19.5 9.5L21.46 12H17V9.5H19.5ZM18 18.5C17.17 18.5 16.5 17.83 16.5 17C16.5 16.17 17.17 15.5 18 15.5C18.83 15.5 19.5 16.17 19.5 17C19.5 17.83 18.83 18.5 18 18.5Z" fill="currentColor"/>
+                    </svg>
+                    <span class="logo__text">CompanyName</span>
+                </a>
+
+                <nav class="nav" id="nav">
+                    <ul class="nav__list">
+                        <li><a href="#hero" class="nav__link">Головна</a></li>
+                        <li><a href="#services" class="nav__link">Послуги</a></li>
+                        <li><a href="#fleet" class="nav__link">Автопарк</a></li>
+                        <li><a href="#about" class="nav__link">Про нас</a></li>
+                        <li><a href="#gallery" class="nav__link">Фото</a></li>
+                        <li><a href="#faq" class="nav__link">FAQ</a></li>
+                        <li><a href="#contacts" class="nav__link">Контакти</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header__contacts">
+                    <a href="tel:+380001234567" class="header__phone">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z" fill="currentColor"/>
+                        </svg>
+                        +38 (000) 123-45-67
+                    </a>
+                </div>
+
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title">Послуги вантажників та вантажні перевезення</h1>
+                <p class="hero__subtitle">Професійні послуги з перевезення вантажів та переїздів у вашому місті. Працюємо швидко, надійно та за доступними цінами.</p>
+                <div class="hero__buttons">
+                    <a href="tel:+380001234567" class="btn btn--primary">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z" fill="currentColor"/>
+                        </svg>
+                        Зателефонувати
+                    </a>
+                    <a href="#services" class="btn btn--secondary">Наші послуги</a>
+                </div>
+                <div class="hero__features">
+                    <div class="hero__feature">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/></svg>
+                        Працюємо 24/7
+                    </div>
+                    <div class="hero__feature">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/></svg>
+                        Власний автопарк
+                    </div>
+                    <div class="hero__feature">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/></svg>
+                        Досвідчена команда
+                    </div>
+                </div>
+
+                <!-- Promo Countdown -->
+                <div class="promo-countdown" id="promoCountdown">
+                    <div class="promo-countdown__icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="promo-countdown__content">
+                        <span class="promo-countdown__label">Замовте прямо зараз зі знижкою <strong>-20%</strong></span>
+                        <span class="promo-countdown__text">Акція закінчується через:</span>
+                    </div>
+                    <div class="promo-countdown__timer" id="countdownTimer">
+                        <div class="promo-countdown__item">
+                            <span class="promo-countdown__number" id="countdownHours">00</span>
+                            <span class="promo-countdown__unit">год</span>
+                        </div>
+                        <div class="promo-countdown__separator">:</div>
+                        <div class="promo-countdown__item">
+                            <span class="promo-countdown__number" id="countdownMinutes">00</span>
+                            <span class="promo-countdown__unit">хв</span>
+                        </div>
+                        <div class="promo-countdown__separator">:</div>
+                        <div class="promo-countdown__item">
+                            <span class="promo-countdown__number" id="countdownSeconds">00</span>
+                            <span class="promo-countdown__unit">сек</span>
+                        </div>
+                    </div>
+                    <button class="promo-countdown__btn btn btn--primary" data-modal="callback">
+                        Отримати знижку
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hero__bg"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наші послуги</h2>
+                <p class="section-subtitle">Повний спектр послуг з вантажних перевезень та переїздів</p>
+            </div>
+            <div class="services__grid">
+                <div class="service-card">
+                    <div class="service-card__image">
+                        <img src="https://placehold.co/400x250/e8f4f8/1a365d?text=Вантажники" alt="Послуги вантажників">
+                    </div>
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Послуги вантажників</h3>
+                        <p class="service-card__desc">Професійні вантажники для будь-яких робіт: завантаження, розвантаження, перенесення меблів та техніки.</p>
+                        <div class="service-card__price">від <strong>200 грн</strong>/год</div>
+                        <button class="btn btn--primary btn--small" data-modal="callback">Замовити дзвінок</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__image">
+                        <img src="https://placehold.co/400x250/e8f4f8/1a365d?text=Перевезення" alt="Вантажні перевезення">
+                    </div>
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Вантажні перевезення</h3>
+                        <p class="service-card__desc">Перевезення вантажів будь-якого обсягу по місту та області. Сучасні автомобілі різної вантажопідйомності.</p>
+                        <div class="service-card__price">від <strong>500 грн</strong>/год</div>
+                        <button class="btn btn--primary btn--small" data-modal="callback">Замовити дзвінок</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__image">
+                        <img src="https://placehold.co/400x250/e8f4f8/1a365d?text=Сміття" alt="Вивіз сміття">
+                    </div>
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Вивіз будівельного сміття</h3>
+                        <p class="service-card__desc">Швидкий вивіз будівельного сміття, старих меблів та непотрібних речей. Працюємо акуратно та оперативно.</p>
+                        <div class="service-card__price">від <strong>800 грн</strong></div>
+                        <button class="btn btn--primary btn--small" data-modal="callback">Замовити дзвінок</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__image">
+                        <img src="https://placehold.co/400x250/e8f4f8/1a365d?text=Підйом" alt="Підйом вантажів">
+                    </div>
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Підйом на поверх</h3>
+                        <p class="service-card__desc">Підйом меблів та техніки на будь-який поверх. Працюємо з ліфтом та без нього.</p>
+                        <div class="service-card__price">від <strong>50 грн</strong>/поверх</div>
+                        <button class="btn btn--primary btn--small" data-modal="callback">Замовити дзвінок</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__image">
+                        <img src="https://placehold.co/400x250/e8f4f8/1a365d?text=Квартира" alt="Квартирний переїзд">
+                    </div>
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Квартирні переїзди</h3>
+                        <p class="service-card__desc">Комплексні послуги з квартирного переїзду: пакування, завантаження, перевезення, розвантаження.</p>
+                        <div class="service-card__price">від <strong>1500 грн</strong></div>
+                        <button class="btn btn--primary btn--small" data-modal="callback">Замовити дзвінок</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__image">
+                        <img src="https://placehold.co/400x250/e8f4f8/1a365d?text=Офіс" alt="Офісний переїзд">
+                    </div>
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Офісні переїзди</h3>
+                        <p class="service-card__desc">Переїзд офісу будь-якого масштабу. Акуратне перевезення оргтехніки, документів та меблів.</p>
+                        <div class="service-card__price">від <strong>2000 грн</strong></div>
+                        <button class="btn btn--primary btn--small" data-modal="callback">Замовити дзвінок</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section class="fleet" id="fleet">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наш автопарк</h2>
+                <p class="section-subtitle">Сучасні вантажні автомобілі для будь-яких завдань</p>
+            </div>
+            <div class="fleet__grid">
+                <div class="fleet-card">
+                    <div class="fleet-card__image">
+                        <img src="https://placehold.co/400x300/1a365d/ffffff?text=Малий" alt="Малий вантажний автомобіль">
+                    </div>
+                    <div class="fleet-card__content">
+                        <h3 class="fleet-card__title">Малий фургон</h3>
+                        <ul class="fleet-card__specs">
+                            <li><span>Вантажопідйомність:</span> <strong>1.5 т</strong></li>
+                            <li><span>Об'єм кузова:</span> <strong>9 м³</strong></li>
+                            <li><span>Розміри:</span> <strong>3×1.8×1.7 м</strong></li>
+                        </ul>
+                        <div class="fleet-card__price">від <strong>500 грн</strong>/год</div>
+                    </div>
+                </div>
+                <div class="fleet-card">
+                    <div class="fleet-card__image">
+                        <img src="https://placehold.co/400x300/1a365d/ffffff?text=Середній" alt="Середній вантажний автомобіль">
+                    </div>
+                    <div class="fleet-card__content">
+                        <h3 class="fleet-card__title">Середній фургон</h3>
+                        <ul class="fleet-card__specs">
+                            <li><span>Вантажопідйомність:</span> <strong>3 т</strong></li>
+                            <li><span>Об'єм кузова:</span> <strong>16 м³</strong></li>
+                            <li><span>Розміри:</span> <strong>4×2×2 м</strong></li>
+                        </ul>
+                        <div class="fleet-card__price">від <strong>700 грн</strong>/год</div>
+                    </div>
+                </div>
+                <div class="fleet-card">
+                    <div class="fleet-card__image">
+                        <img src="https://placehold.co/400x300/1a365d/ffffff?text=Великий" alt="Великий вантажний автомобіль">
+                    </div>
+                    <div class="fleet-card__content">
+                        <h3 class="fleet-card__title">Великий фургон</h3>
+                        <ul class="fleet-card__specs">
+                            <li><span>Вантажопідйомність:</span> <strong>5 т</strong></li>
+                            <li><span>Об'єм кузова:</span> <strong>30 м³</strong></li>
+                            <li><span>Розміри:</span> <strong>6×2.4×2.2 м</strong></li>
+                        </ul>
+                        <div class="fleet-card__price">від <strong>900 грн</strong>/год</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section class="advantages">
+        <div class="container">
+            <div class="advantages__grid">
+                <div class="advantage">
+                    <div class="advantage__icon">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z" fill="currentColor"/></svg>
+                    </div>
+                    <h3 class="advantage__title">Низькі ціни</h3>
+                    <p class="advantage__desc">Доступні ціни без прихованих платежів. Оплата за фактично виконану роботу.</p>
+                </div>
+                <div class="advantage">
+                    <div class="advantage__icon">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" fill="currentColor"/></svg>
+                    </div>
+                    <h3 class="advantage__title">Досвідчена команда</h3>
+                    <p class="advantage__desc">Кваліфіковані вантажники з багаторічним досвідом роботи.</p>
+                </div>
+                <div class="advantage">
+                    <div class="advantage__icon">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z" fill="currentColor"/></svg>
+                    </div>
+                    <h3 class="advantage__title">Оперативність</h3>
+                    <p class="advantage__desc">Швидкий виїзд протягом години. Працюємо без вихідних.</p>
+                </div>
+                <div class="advantage">
+                    <div class="advantage__icon">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z" fill="currentColor"/></svg>
+                    </div>
+                    <h3 class="advantage__title">Зручна оплата</h3>
+                    <p class="advantage__desc">Готівковий та безготівковий розрахунок. Працюємо з юридичними особами.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about__inner">
+                <div class="about__content">
+                    <h2 class="section-title">Про нашу компанію</h2>
+                    <p>Ми працюємо на ринку вантажних перевезень вже понад <strong>6 років</strong>. За цей час ми здобули довіру сотень клієнтів та накопичили величезний досвід у сфері переїздів та вантажних робіт.</p>
+                    <p>Наша команда складається з професійних вантажників, які дбайливо ставляться до вашого майна. Ми гарантуємо збереження вантажу та виконання робіт у встановлені терміни.</p>
+                    <p>Працюємо як з фізичними, так і з юридичними особами. Надаємо повний пакет документів для бухгалтерії.</p>
+                    <div class="about__stats">
+                        <div class="about__stat">
+                            <span class="about__stat-value">6+</span>
+                            <span class="about__stat-label">років досвіду</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__stat-value">1000+</span>
+                            <span class="about__stat-label">виконаних замовлень</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__stat-value">50+</span>
+                            <span class="about__stat-label">постійних клієнтів</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about__image">
+                    <img src="https://placehold.co/500x400/e8f4f8/1a365d?text=Команда" alt="Наша команда">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Фотогалерея</h2>
+                <p class="section-subtitle">Наші роботи та команда в дії</p>
+            </div>
+            <div class="gallery__grid">
+                <div class="gallery__item">
+                    <img src="https://placehold.co/400x300/e8f4f8/1a365d?text=Фото+1" alt="Робота вантажників">
+                </div>
+                <div class="gallery__item">
+                    <img src="https://placehold.co/400x300/e8f4f8/1a365d?text=Фото+2" alt="Вантажний автомобіль">
+                </div>
+                <div class="gallery__item">
+                    <img src="https://placehold.co/400x300/e8f4f8/1a365d?text=Фото+3" alt="Переїзд офісу">
+                </div>
+                <div class="gallery__item">
+                    <img src="https://placehold.co/400x300/e8f4f8/1a365d?text=Фото+4" alt="Наша команда">
+                </div>
+                <div class="gallery__item">
+                    <img src="https://placehold.co/400x300/e8f4f8/1a365d?text=Фото+5" alt="Завантаження меблів">
+                </div>
+                <div class="gallery__item">
+                    <img src="https://placehold.co/400x300/e8f4f8/1a365d?text=Фото+6" alt="Квартирний переїзд">
+                </div>
+                <div class="gallery__item">
+                    <img src="https://placehold.co/400x300/e8f4f8/1a365d?text=Фото+7" alt="Вивіз сміття">
+                </div>
+                <div class="gallery__item">
+                    <img src="https://placehold.co/400x300/e8f4f8/1a365d?text=Фото+8" alt="Робота вантажників">
+                </div>
+                <div class="gallery__item">
+                    <img src="https://placehold.co/400x300/e8f4f8/1a365d?text=Фото+9" alt="Наш автопарк">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Часті запитання</h2>
+                <p class="section-subtitle">Відповіді на популярні питання наших клієнтів</p>
+            </div>
+            <div class="faq__list">
+                <div class="faq__item">
+                    <button class="faq__question">
+                        Як замовити послуги вантажників?
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Зателефонуйте нам за вказаним номером або залиште заявку на сайті. Наш менеджер зв'яжеться з вами протягом 15 хвилин для уточнення деталей замовлення.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        Скільки коштують послуги вантажників?
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Вартість послуг вантажників починається від 200 грн/год за одного працівника. Точна ціна залежить від обсягу робіт, кількості вантажників та складності завдання.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        Чи працюєте ви у вихідні та святкові дні?
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Так, ми працюємо без вихідних, 7 днів на тиждень. У святкові дні також приймаємо замовлення, але вартість послуг може бути збільшена на 20-30%.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        Як швидко ви можете приїхати?
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>У більшості випадків ми можемо виїхати протягом 1-2 годин після підтвердження замовлення. Для планових переїздів рекомендуємо бронювати за 1-2 дні.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        Чи надаєте ви пакувальні матеріали?
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Так, ми можемо надати картонні коробки, стрейч-плівку, бульбашкову плівку та інші пакувальні матеріали за додаткову плату. Також можемо виконати професійне пакування речей.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        Чи несете ви відповідальність за збереження вантажу?
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Так, ми несемо повну матеріальну відповідальність за збереження вашого майна під час перевезення. У випадку пошкодження з нашої вини, ми компенсуємо збитки.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        Які способи оплати ви приймаєте?
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Ми приймаємо готівку, оплату на карту та безготівковий розрахунок для юридичних осіб. Оплата здійснюється після виконання робіт.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        Чи працюєте ви з юридичними особами?
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Так, ми активно співпрацюємо з юридичними особами та ФОП. Надаємо повний пакет документів: договір, акт виконаних робіт, рахунок-фактуру.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <div class="contacts__inner">
+                <div class="contacts__info">
+                    <h2 class="section-title">Контакти</h2>
+                    <div class="contacts__list">
+                        <div class="contacts__item">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
+                            <div>
+                                <strong>Адреса</strong>
+                                <p>м. Київ, вул. Прикладна, 123</p>
+                            </div>
+                        </div>
+                        <div class="contacts__item">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z" fill="currentColor"/></svg>
+                            <div>
+                                <strong>Телефони</strong>
+                                <p><a href="tel:+380001234567">+38 (000) 123-45-67</a></p>
+                                <p><a href="tel:+380009876543">+38 (000) 987-65-43</a></p>
+                            </div>
+                        </div>
+                        <div class="contacts__item">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+                            <div>
+                                <strong>Email</strong>
+                                <p><a href="mailto:info@example.com">info@example.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contacts__item">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z" fill="currentColor"/></svg>
+                            <div>
+                                <strong>Графік роботи</strong>
+                                <p>Пн-Нд: 08:00 - 22:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contacts__social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill="currentColor"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.254 1.216.598 1.772 1.153.509.5.902 1.105 1.153 1.772.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 01-1.153 1.772c-.5.508-1.105.902-1.772 1.153-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 01-1.772-1.153 4.904 4.904 0 01-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 011.153-1.772A4.897 4.897 0 015.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 1.802c-2.67 0-2.986.01-4.04.059-.976.045-1.505.207-1.858.344-.466.182-.8.398-1.15.748-.35.35-.566.684-.748 1.15-.137.353-.3.882-.344 1.857-.048 1.055-.058 1.37-.058 4.041 0 2.67.01 2.986.058 4.04.045.976.207 1.505.344 1.858.182.466.399.8.748 1.15.35.35.684.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058 2.67 0 2.987-.01 4.04-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.684.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041 0-2.67-.01-2.986-.058-4.04-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.055-.048-1.37-.058-4.041-.058zm0 3.063a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 8.468a3.333 3.333 0 100-6.666 3.333 3.333 0 000 6.666zm6.538-8.671a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z" fill="currentColor"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Telegram">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.36-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.49 1.02-.74 3.98-1.73 6.64-2.87 7.97-3.43 3.8-1.6 4.59-1.88 5.1-1.89.11 0 .37.03.54.17.14.12.18.28.2.45-.01.06.01.24 0 .38z" fill="currentColor"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contacts__form">
+                    <h3>Замовити дзвінок</h3>
+                    <form id="callbackForm">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Ваше ім'я" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Ваш телефон" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Коментар (необов'язково)" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full">Надіслати заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__logo">
+                    <svg class="logo__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 8H17V4H3C1.9 4 1 4.9 1 6V17H3C3 18.66 4.34 20 6 20C7.66 20 9 18.66 9 17H15C15 18.66 16.34 20 18 20C19.66 20 21 18.66 21 17H23V12L20 8ZM6 18.5C5.17 18.5 4.5 17.83 4.5 17C4.5 16.17 5.17 15.5 6 15.5C6.83 15.5 7.5 16.17 7.5 17C7.5 17.83 6.83 18.5 6 18.5ZM19.5 9.5L21.46 12H17V9.5H19.5ZM18 18.5C17.17 18.5 16.5 17.83 16.5 17C16.5 16.17 17.17 15.5 18 15.5C18.83 15.5 19.5 16.17 19.5 17C19.5 17.83 18.83 18.5 18 18.5Z" fill="currentColor"/>
+                    </svg>
+                    <span>CompanyName</span>
+                </div>
+                <p class="footer__copy">&copy; 2024 CompanyName. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="callbackModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" aria-label="Закрити">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z" fill="currentColor"/></svg>
+            </button>
+            <h3>Замовити дзвінок</h3>
+            <form id="modalCallbackForm">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Ваше ім'я" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="Ваш телефон" required>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full">Надіслати</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <button class="chat-widget__trigger" id="chatTrigger" aria-label="Відкрити чат">
+            <svg class="chat-widget__icon chat-widget__icon--chat" viewBox="0 0 24 24" fill="none">
+                <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM20 16H5.17L4 17.17V4H20V16Z" fill="currentColor"/>
+                <path d="M7 9H17V11H7V9ZM7 6H17V8H7V6ZM7 12H14V14H7V12Z" fill="currentColor"/>
+            </svg>
+            <svg class="chat-widget__icon chat-widget__icon--close" viewBox="0 0 24 24" fill="none">
+                <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z" fill="currentColor"/>
+            </svg>
+            <span class="chat-widget__badge" id="chatBadge">1</span>
+        </button>
+
+        <div class="chat-widget__popup" id="chatPopup">
+            <div class="chat-widget__header">
+                <div class="chat-widget__avatar">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="chat-widget__info">
+                    <span class="chat-widget__name">Служба підтримки</span>
+                    <span class="chat-widget__status">
+                        <span class="chat-widget__status-dot"></span>
+                        Онлайн
+                    </span>
+                </div>
+                <button class="chat-widget__close" id="chatClose" aria-label="Закрити">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z" fill="currentColor"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="chat-widget__messages" id="chatMessages">
+                <div class="chat-widget__message chat-widget__message--incoming">
+                    <div class="chat-widget__message-content">
+                        <p>Вітаємо! 👋</p>
+                        <p>Чим можемо допомогти? Напишіть ваше запитання, і ми відповімо якнайшвидше.</p>
+                    </div>
+                    <span class="chat-widget__message-time">Зараз</span>
+                </div>
+            </div>
+
+            <form class="chat-widget__form" id="chatForm">
+                <input type="text" class="chat-widget__input" id="chatInput" placeholder="Введіть повідомлення..." autocomplete="off">
+                <button type="submit" class="chat-widget__send" aria-label="Надіслати">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="currentColor"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
